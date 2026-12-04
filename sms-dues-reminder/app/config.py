@@ -5,12 +5,26 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
+#DEFAULT_MESSAGE_TEMPLATE = (
+#    "Hi {name}, this is a gentle reminder that your outstanding UAS dues balance is ${balance}. "
+#    "Please Zelle your dues payment to unitedallstarsmd@gmail.com at your earliest convenience. "
+#    "Also, please reach out to the FinSec if you require payment arrangement options. Thank you."
+#)
 DEFAULT_MESSAGE_TEMPLATE = (
-    "Hi {name}, this is a gentle reminder that your outstanding UAS dues balance is ${balance}. "
-    "Please Zelle your dues payment to unitedallstarsmd@gmail.com at your earliest convenience. "
-    "Also, please reach out to the FinSec if you require payment arrangement options. Thank you."
-)
 
+"Greetings {name}. "
+
+"THIS IS THE AUTOMATED UAS SMS DUES REMINDER NOTIFICATION SYSTEM. "
+"The 2026 UAS EOY/Xmas Party is TOMORROW, Saturday, Dec. 5! "
+"Our records indicate that your $100 Xmas Party dues are still outstanding. "
+"This is a friendly reminder that the payment of $100 is due by midnight Saturday after which the automatic $50 penalty is added to your bill. "
+"Please Zelle your payment As Soon As Possible to: unitedallstarsmd@gmail.com "
+"After payment, please send your receipt to the UAS Financial Secretary for verification. "
+"If you have already paid, please send your receipt for verification so our records can be updated. "
+"IMPORTANT: This is an official automated message from United All Stars (UAS). THIS IS NOT SPAM OR A PHISHING ATTEMPT. "
+"Thank you, "
+"UAS Financial Team."
+)
 
 @dataclass(frozen=True)
 class Settings:
